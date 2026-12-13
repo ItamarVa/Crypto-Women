@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:38:24.696Z",
+  "updated": "2026-12-13T11:11:13.138Z",
   "count": 46,
   "sources": [
     "The Defiant",
@@ -17,6 +17,57 @@
       "lang": "en",
       "date": "2026-12-16T15:00:00.000Z",
       "image": "https://cdn.thedefiant.io/pasted-1797024225558-png-98d36be6-315a-4676-80fd-4fdd2b7ead40.png",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "c4zi4s",
+      "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
+      "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-13T06:52:24.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b5af58c9a94210d1f4d682d025dfb9f643a519c-2048x1152.webp?fm=webp&amp;q=85",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "1tfaasz",
+      "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
+      "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-13T04:43:53.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/a30f127d150e2539c930b53bd386de4a2c86fac3-2048x1152.webp?fm=webp&amp;q=85",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "99lu5l",
+      "title": "Re Announces Higher reUSD Spread and Possible Exit Queue",
+      "link": "https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-13T00:11:22.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/8cb8bc93553a922a9fae5b72a8d4d4c481631db8-2048x1152.webp?fm=webp&amp;q=85",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -162,54 +213,6 @@
       "gen_v": null
     },
     {
-      "id": "16cpe3r",
-      "title": "1.586 Billion KAS Moves After Ledger’s Kaspa Patch",
-      "link": "https://thedefiant.io/news/security/1-586-billion-kas-moves-after-ledger-s-kaspa-patch",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-12T16:24:06.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/2aff9292085ffd4a189c7c52cc1c8ebfdd3050d6-2048x1152.webp?fm=webp&amp;q=85",
-      "title_he": "הבינה המלאכותית נכנסת למערך האבטחה של עולם הקריפטו: הזדמנויות וסיכונים",
-      "brief_he": "שימוש במודלי בינה מלאכותית לזיהוי פרצות אבטחה בבלוקצ'יין משנה את חוקי המשחק, אך מציב אתגרים חדשים להגנה על פרוטוקולים מורכבים.",
-      "commentary_he": "תחום אבטחת המידע בבלוקצ'יין עובר תהליך של טרנספורמציה משמעותית בשנתיים האחרונות, כאשר מודלי בינה מלאכותית (AI) הופכים לכלי עבודה מרכזיים עבור חוקרי אבטחה. עד לא מזמן, תהליך הביקורת (Audit) של קוד היה משימה אנושית מפרכת, שדרשה מומחים שיקראו שורות קוד ארוכות וינסו לאתר כשלים לוגיים או פרצות מתמטיות. כיום, הבינה המלאכותית מסוגלת לסרוק כמויות עצומות של מידע טכני במהירות חסרת תקדים, לזהות דפוסים שחמקו מעיניהם של מפתחים מנוסים במשך שנים, ולהציע בדיקות מעמיקות ללא צורך בכתיבת כל תרחיש מאפס. מדובר בשינוי פרדיגמה שמשפיע לא רק על היעילות של פיתוח פרויקטים, אלא גם על האופן שבו אנחנו תופסים את חסינותן של רשתות מבוזרות.\n\nאחד המקרים הבולטים הממחישים את כוחה של הטכנולוגיה הזו התרחש במאי 2026, כאשר חוקר האבטחה טיילור הורנבי השתמש במודל Claude Opus 4.8 כדי לחשוף פרצה קריטית ברכיב ה-Orchard של רשת Zcash. לפי הדיווח, הפרצה, שהייתה קיימת מאז השקת הרכיב ב-2022, נגעה לשימוש בטכניקת הוכחות באפס ידיעה (Zero-knowledge proofs) ועלולה הייתה לאפשר יצירת מטבעות ZEC מזויפים ללא יכולת זיהוי. המקרה מדגים כיצד כלי AI יכולים לבצע סימולציות מורכבות בסביבות בדיקה מבודדות. במקביל, ניסויים רחבי היקף שנערכו ב-2026, דוגמת זה של חברת Anthropic שהפעילה 45 סוכני AI לניתוח 15 פרויקטי קוד פתוח במקביל, מצביעים על המגמה של מעבר מסריקה נקודתית לעבודה במערכים מתואמים המכסים מספר רכיבי מערכת בו-זמנית.\n\nהרקע לשינוי הזה נעוץ במורכבות הגוברת של פרוטוקולי Web3. ככל שהקוד הופך למסועף יותר, כך גדל הסיכון לטעויות אנוש שקשה לאתר באמצעים מסורתיים. בעבר, כלי אוטומציה סייעו בזיהוי שגיאות תכנות בסיסיות, אך הם לא יכלו להבין את ה\"כוונה\" של המפתח או את ההיגיון המוניטרי של הפרוטוקול. המודלים הנוכחיים מסוגלים לשלב בין הבנה של ספרות טכנית לבין יכולות הרצת קוד, מה שמאפשר להם לא רק להצביע על בעיה, אלא גם לאמת אותה בסביבה מבודדת. עם זאת, חשוב להדגיש כי היכולות הללו אינן חסינות מטעויות; סוכני AI המשתמשים באותה תשתית עלולים לחזור על אותן שגיאות לוגיות, ולכן נדרשת עדיין עין אנושית מנוסה כדי לאשר את הממצאים ולהוציא לפועל תיקונים בשטח.\n\nהתמונה הרחבה יותר מעלה חששות כבדים לגבי עתיד ההגנה על נכסים דיגיטליים. בעוד שחוקרים משתמשים ב-AI כדי לחזק את הרשת, גורמים עוינים יכולים להשתמש באותם כלים כדי למצוא פרצות לפני שהן נסגרות. דאגה זו הובילה את הסוכנות לביטחון לאומי של ארה\"ב (NSA) בדצמבר 2026 לקרוא למפעילי מערכות לאומיות להאיץ את המעבר להצפנה עמידה לקוונטים (Post-quantum cryptography). לפי הפרסומים, חברות ה-AI הגדולות, ובהן OpenAI ו-Anthropic, אישרו כי מודלים שטרם שוחררו לציבור חשפו חולשות במערכות הצפנה קיימות, מה שמציב את תעשיית הקריפטו בפני מציאות של מרוץ חימוש טכנולוגי מתמיד שבו ההגנה חייבת להקדים את התקיפה.\n\nלסיכום, שילוב הבינה המלאכותית באבטחת בלוקצ'יין הוא כלי רב עוצמה שמשנה את הדינמיקה בין הגנה להתקפה. עבור המשקיע או המשתמש הממוצע, חשוב להבין שגם פרויקטים שנחשבו לבטוחים שנים ארוכות עשויים להיחשף לפתע לפרצות חדשות תחת מבטם של מודלים משוכללים. האבטחה הופכת לדינמית יותר, מה שמחייב את הפרויקטים להקדיש משאבים רבים יותר לניטור מתמיד ולא רק לביקורות תקופתיות. הטכנולוגיה מספקת לנו כלים טובים יותר לזיהוי סיכונים, אך היא אינה מבטלת את הצורך בזהירות ובחשיבה ביקורתית לגבי היכן אנחנו בוחרים להפקיד את ההון שלנו.",
-      "terms_he": [
-        {
-          "term": "Zero-knowledge proofs",
-          "explain": "שיטה קריפטוגרפית המאפשרת לאמת אמיתות של מידע מבלי לחשוף את המידע עצמו."
-        },
-        {
-          "term": "Post-quantum cryptography",
-          "explain": "אלגוריתמי הצפנה שנועדו לעמוד בפני כוח החישוב של מחשבים קוונטיים עתידיים."
-        }
-      ],
-      "points_he": [
-        "הבינה המלאכותית מאפשרת גילוי פרצות אבטחה מורכבות במהירות שחורגת מהיכולת האנושית.",
-        "השימוש ב'סוכני AI' מאפשר לבצע בדיקות היקפיות על מספר רכיבי מערכת בו-זמנית.",
-        "קיימת סכנה כפולה: הכלים שמגנים על הרשת עשויים לשמש גם תוקפים למציאת נקודות תורפה.",
-        "הצורך במעבר להצפנה עמידה לקוונטים הופך לדחוף יותר לאור יכולות ה-AI החדשות."
-      ],
-      "meaning_he": "ההתפתחות הזו מסמנת מעבר לעידן שבו אבטחת רשתות קריפטו הופכת לקרב של מודלים חישוביים, מה שמחייב את המשקיעים להעדיף פרויקטים שמשקיעים באופן עקבי בביקורות אבטחה מתקדמות.",
-      "gen_v": 6
-    },
-    {
-      "id": "11pi0zk",
-      "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
-      "link": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-12T15:34:56.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/6502851fd20c698f7fcd6b1096f8cff91e2610fe-2048x1152.webp?fm=webp&amp;q=85",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
       "id": "r18ur1",
       "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
       "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
@@ -235,23 +238,6 @@
       "lang": "en",
       "date": "2026-12-12T15:00:16.000Z",
       "image": "https://img.youtube.com/vi/XPUGbtlr7UU/hqdefault.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "502as6",
-      "title": "Reuters: Alice Huang Directed Megaspeed Work After Exit",
-      "link": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-12T14:41:56.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/4b9aceb89628d47ab3511454818ac69d1654a97b-2048x1152.webp?fm=webp&amp;q=85",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
