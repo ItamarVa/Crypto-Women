@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:25:48.984Z",
+  "updated": "2026-12-19T22:45:00.373Z",
   "count": 46,
   "sources": [
     "The Defiant",
@@ -8,6 +8,40 @@
     "Bitcoin Embassy TLV"
   ],
   "items": [
+    {
+      "id": "1ew6jgu",
+      "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
+      "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-19T20:43:42.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/93f24f92f729ee6cf051fa9f671edd8841936d6e-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "1jc26cm",
+      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+      "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post…",
+      "source": "Bitcoin Magazine",
+      "lang": "en",
+      "date": "2026-12-19T18:30:04.000Z",
+      "image": "https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
     {
       "id": "1jrkwtw",
       "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
@@ -221,23 +255,6 @@
       "lang": "en",
       "date": "2026-12-18T23:19:39.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/92e73ba4752acf2c7934c4bf21fd15ddc064a382-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "15upnzj",
-      "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
-      "link": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-18T23:01:21.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/88fbbd1c30734406a5d01c501887da715a0f4480-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -583,30 +600,18 @@
       "lang": "en",
       "date": "2026-12-17T22:41:13.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
+      "title_he": "פשרת המיליארד של חברת Block: כשצמיחה מהירה פוגשת רגולציה קשיחה",
+      "brief_he": "חברת הפינטק Block הסכימה לשלם קרוב למיליארד דולר בעקבות מחדלים בנהלי מניעת הלבנת הון בפעילות ה-Cash App שלה.",
+      "commentary_he": "החדשות האחרונות על אודות חברת הפינטק Block, המוכרת בעיקר בזכות אפליקציית התשלומים הפופולרית Cash App, מציבות סימן שאלה משמעותי על הדרך שבה חברות טכנולוגיה מאזנות בין צמיחה מהירה לבין עמידה בדרישות החוק. על פי דיווחים רשמיים שהגיעו מבית משפט פדרלי במנהטן, החברה הגיעה להסדר פשרה של כמעט מיליארד דולר עם הרשויות בארצות הברית, לאחר שנמצא כי מנגנוני מניעת הלבנת ההון (AML) שלה היו פגומים באופן עקבי לאורך שנים. עבור משקיעים ומשתמשים במערכות פינטק וקריפטו, האירוע הזה מהווה תזכורת לכך שהשקיפות והפיקוח אינם רק עניין בירוקרטי, אלא נדבך יסודי שבלעדיו המערכת כולה נחשפת לסיכונים משפטיים ותפעוליים כבדים.\n\nהיקף הקנסות וההסדר מציג נתונים חריגים בחומרתם. על פי הפרסומים, Block הסכימה לשלם קנסות פליליים בהיקף של יותר מ-964 מיליון דולר, הכוללים 200 מיליון דולר בקנסות ישירים וכ-764 מיליון דולר בחילוט כספים, כאשר הסכום קוזז ב-200 מיליון דולר בשל קנסות רגולטוריים קודמים. לפי כתב האישום, ההתנהלות הלקויה התפרסה על פני התקופה שבין סוף 2019 לתחילת 2023. הנתונים מציגים תמונה של מערכת פרוצה: ב-2020 נפתחו 269,431 חשבונות באמצעות 2,305 מספרי ביטוח לאומי בלבד, ועד אמצע 2021 הצטברו במערכת למעלה מ-250,000 התראות על עסקאות חשודות שלא זכו למענה. יתרה מכך, נתונים שפורסמו מצביעים על כך שבינואר 2021, כ-53% מחשבונות הביטקוין שנדגמו השתמשו בפרטים מזוהים שקריים או בלתי ניתנים לאימות, וסכום של כ-424 מיליון דולר עבר דרך חשבונות שהיו מושעים או סגורים.\n\nהרקע לפרשה נעוץ בביקורת ארוכת שנים על מנגנוני הציות של האפליקציה. כבר ב-2019 התריעו גורמים פנימיים בחברה כי הניטור הלקוי של פעילות הביטקוין עלול להפוך את הפלטפורמה לכר פורה להלבנת הון. העניין צבר תאוצה לאחר שדו\"ח של חברת Hindenburg, המתמחה במכירה בחסר, העלה טענות קשות נגד Cash App ב-2023, מה שהוביל לפתיחת חקירה פדרלית רחבת היקף. כעת, כחלק מההסדר, החברה חתמה על הסכם להשעיית הליכים פליליים (deferred-prosecution agreement), במסגרתו היא מחויבת לבצע רפורמה מקיפה במערך הציות שלה במהלך שלוש השנים הקרובות, תחת פיקוח הדוק של הרשויות.\n\nעבור תעשיית הקריפטו, המקרה של Block מדגיש את הקונפליקט בין הרצון להנגיש את הטכנולוגיה לקהל הרחב לבין הצורך להגן על המערכת מפני ניצול לרעה. לפי טענות התביעה, הכשלים במערכת אפשרו הלבנת כספים שמקורם בהונאות דמי אבטלה, סחר בבני אדם וניצול קטינים, כאשר החברה עצמה דיווחה על אלפי מקרים של חשד לניצול לרשויות בסוף 2021. מדובר בנקודת מבט קריטית: כאשר חברות טכנולוגיה בוחרות בתעדוף של שורת הרווח על פני אכיפת חוק, הן לא רק מסכנות את המוניטין שלהן, אלא עלולות לבלום את התפתחות התעשייה כולה בעיני הרגולטורים. המקרה הזה מגיע בתזמון רגיש במיוחד עבור Block, שכן החברה הגישה לאחרונה בקשה לקבלת רישיון בנקאי פדרלי שיאפשר לה להחזיק בביטקוין ולבצע סליקה של מטבעות יציבים (stablecoins).\n\nלסיכום, הפרשה הזו אינה רק אירוע משפטי נקודתי, אלא אות אזהרה לכל מי שפועל במרחב הפינטק. היא מזכירה לנו כי היציבות של נכסים דיגיטליים ופלטפורמות תשלומים תלויה בראש ובראשונה באמון הציבור והרגולטור. עבור משקיעים ומשתמשים, המסקנה המרכזית היא שיש לבחון את רמת הציות והרגולציה של החברות שבהן אנו בוחרים להפקיד את כספינו. בעוד שהחדשנות הטכנולוגית היא הלב הפועם של עולם הקריפטו, ללא \"שומרי סף\" אפקטיביים, המערכת כולה הופכת לפגיעה יותר. בטווח הארוך, השקיפות היא זו שתקבע אילו פרויקטים ישרדו את המעבר מהשוליים אל המיינסטרים הפיננסי.",
       "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "194uh9v",
-      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
-      "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-      "summary": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital…",
-      "source": "Bitcoin Magazine",
-      "lang": "en",
-      "date": "2026-12-17T22:27:14.000Z",
-      "image": "https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
+      "points_he": [
+        "עמידה בתקנות AML ו-KYC היא תנאי סף לקיום פעילות עסקית לגיטימית בעולם הקריפטו והפינטק.",
+        "חברות המבקשות להשתלב במערכת הבנקאית המסורתית נדרשות לרמת פיקוח פנימי מחמירה בהרבה מהמקובל בסטארט-אפים בשלבי צמיחה מוקדמים.",
+        "השפעתן של חברות מחקר ומשקיעים אקטיביסטים (כמו Hindenburg) על חשיפת כשלים תפעודיים הופכת למשמעותית יותר ויותר.",
+        "הסדרי פשרה עם הרגולטור כוללים לרוב חובת שינוי מבני ופיקוח ארוך טווח, דבר שמשפיע על היכולת התפעולית והאסטרטגית של החברה."
+      ],
+      "meaning_he": "המקרה מדגיש את המחיר הכבד של הזנחת רגולציה בתעשיית הקריפטו ומראה כיצד כשלים בציות עלולים לעכב את השאיפה של חברות פינטק לקבל מעמד בנקאי רשמי.",
+      "gen_v": 6
     },
     {
       "id": "1hhw895",
