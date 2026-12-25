@@ -1,13 +1,52 @@
 {
-  "updated": "2026-12-25T04:11:50.335Z",
+  "updated": "2026-12-25T15:28:44.605Z",
   "count": 46,
   "sources": [
-    "Bitcoin Magazine",
     "Decrypt",
+    "Bitcoin Magazine",
     "The Defiant",
     "Bitcoin Embassy TLV"
   ],
   "items": [
+    {
+      "id": "1pkty9u",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+      "source": "Decrypt",
+      "lang": "en",
+      "date": "2026-12-25T14:01:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Doge4-gID_7.png",
+      "title_he": "סיכום שנת 2026: הפער בין ההכרה הממסדית לביצועי השוק של Dogecoin",
+      "brief_he": "שנת 2026 סימנה ציוני דרך רגולטוריים וטכנולוגיים משמעותיים עבור Dogecoin, אך אלו לא הצליחו לתרגם את עצמם לעלייה בערך השוק.",
+      "commentary_he": "שנת 2026 הייתה שנה של ניגודים חריפים עבור Dogecoin, המטבע שהחל את דרכו כמם אינטרנטי והפך לאחד הנכסים המדוברים ביותר בתעשייה. מצד אחד, השנה הזו אופיינה בהישגים משמעותיים ברמה הממסדית והטכנולוגית, שרבים בקהילה ציפו להם זמן רב. מצד שני, הביצועים בשוק היו מאכזבים עבור המשקיעים, כאשר המטבע מסיים את השנה הרחק משיאי העבר שלו. עבור מי שעוקב אחר התפתחות המטבעות הדיגיטליים, המקרה של Dogecoin השנה מהווה שיעור מאלף על ההבדל בין פיתוח תשתיות לבין תנודות מחיר בשוק חופשי. הניסיון להקנות למטבע מעמד של נכס לגיטימי נתקל במציאות מאתגרת שבה העניין מצד הקונים המוסדיים והפרטיים לא עמד בציפיות.\n\nעל פי הנתונים שפורסמו, פתחה השנה את שעריה עם אופטימיות מסוימת, כאשר בינואר זינק המטבע ב-17% בעקבות השקת קרנות סל (ETF) ראשונות מסוגן. עם זאת, התמונה השתנתה במהירות. נכון ל-16 בדצמבר, נסחר ה-DOGE סביב רמה של 0.043 דולר, ירידה של כ-70% מהשיא שנרשם בתחילת השנה וצניחה של כ-93% לעומת שיא כל הזמנים של 2021. הנתונים מראים כי למרות אישור רגולטורי מצד ה-SEC וה-CFTC שסיווגו את המטבע כסחורה דיגיטלית, השוק הגיב באדישות. בולטת במיוחד הייתה ההחלטה של קרן Bitwise בקיץ לפרק את קרן הסל שלה, שהחזיקה בנכסים בשווי של כ-722,000 דולר בלבד, מה שמעיד על היעדר ביקוש מוסדי מתמשך.\n\nברקע הדברים, ניסיונות לבנות תשתית טכנולוגית סביב המטבע לא פסקו. בספטמבר השיקה ה-Dogecoin Foundation את רשת הבדיקות של DogeOS, שכבת יישומים תואמת את'ריום שנועדה לאפשר פיתוח של שירותי DeFi כמו הלוואות ומסחר בחוזים עתידיים. המטרה המוצהרת היא להוסיף ערך שימושי (Utility) למטבע מבלי לפגוע בטוהר של רשת הבלוקצ'יין המקורית. יתרה מכך, הקמת Dogecoin Labs נועדה לרכז תחת קורת גג אחת את הארנקים והכלים למפתחים. אלו צעדים אסטרטגיים שנועדו להפוך את המטבע ליותר מאשר כלי למסחר ספקולטיבי, אלא לבסיס לכלכלה מבוזרת מורכבת יותר, אך נראה שהשוק עדיין לא מתמחר את הפיתוחים הללו כגורמי צמיחה מיידיים.\n\nסוגיית הממשק עם עולם התשלומים האמיתי נותרה נקודת תורפה מרכזית. הציפיות הגבוהות סביב שילוב המטבע בתוך פלטפורמת X של אילון מאסק לא התממשו כפי שרבים קיוו. בעוד ששירות התשלומים X Money הושק לבסוף בארה\"ב ביולי, הוא כלל כרטיס דביט של ויזה ותשואה של 6%, אך ללא שילוב של קריפטו. היעדר השימוש הממשי במטבע כאמצעי תשלום נרחב, למרות הדיבורים התכופים של מאסק על הפיכת הפלטפורמה למרכז פיננסי, הותיר את המשקיעים ללא ה\"דלק\" שהיה אמור להניע את הביקוש. המהלכים הללו מדגישים את הפער בין חזון טכנולוגי לבין יישום עסקי בשטח, במיוחד כשמדובר במערכות פיננסיות מסורתיות שמרניות.\n\nלסיכום, שנת 2026 מלמדת אותנו שרגולציה חיובית ופיתוחים טכנולוגיים הם תנאים הכרחיים אך לא מספיקים ליצירת ערך בשוק הקריפטו. בעוד שהתשתית של Dogecoin הפכה למקצועית ומסודרת יותר, המחיר נותר תלוי במצבי רוח של השוק ובביקוש קמעונאי שלא הגיע. עבור משקיעים, המסקנה היא ברורה: פרויקט בלוקצ'יין דורש סבלנות רבה, וההבטחות ל\"שימושיות\" לוקחות זמן רב להפוך למציאות כלכלית. המקרה של DOGE מדגים כיצד נכס יכול לקבל את כל האישורים הנכונים מהרגולטורים ולבנות ארגונים מרשימים, ועדיין להישאר תלוי במידה רבה בנזילות ובתנודות שוק שקשה לחזות.",
+      "terms_he": [],
+      "points_he": [
+        "הכרה רגולטורית כסחורה (Commodity) אינה מבטיחה עליות מחיר בשוק.",
+        "פיתוחים טכנולוגיים כמו DogeOS נועדו לייצר ערך ארוך טווח, אך השפעתם על המחיר אינה מיידית.",
+        "הפער בין הבטחות לממשקים פיננסיים (כמו X Money) לבין היישום בפועל נותר סיכון משמעותי.",
+        "היעדר ביקוש מוסדי יציב הוביל לכישלון של קרנות סל קטנות בשוק."
+      ],
+      "meaning_he": "הסיפור של Dogecoin ב-2026 מדגיש את הפער בין תשתית טכנולוגית לבין אימוץ שוק, ומזכיר למשקיעים שגם נכסים מאושרים רגולטורית תלויים בביקוש ריאלי ולא רק בהתלהבות.",
+      "gen_v": 6
+    },
+    {
+      "id": "pgwwqi",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared…",
+      "source": "Bitcoin Magazine",
+      "lang": "en",
+      "date": "2026-12-25T14:00:05.000Z",
+      "image": "https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
     {
       "id": "qix4pa",
       "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
@@ -475,23 +514,6 @@
       "gen_v": 6
     },
     {
-      "id": "ep12it",
-      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-      "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-      "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a…",
-      "source": "Bitcoin Magazine",
-      "lang": "en",
-      "date": "2026-12-23T15:59:00.000Z",
-      "image": "https://www.youtube.com/embed/Ln1nrQJQg_Y",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
       "id": "txe2g",
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -585,23 +607,6 @@
       "lang": "en",
       "date": "2026-12-22T19:01:02.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "gr4npn",
-      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-      "source": "Decrypt",
-      "lang": "en",
-      "date": "2026-12-22T17:01:03.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/03/ai-agents-decrypt-style-gID_7.jpg",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
