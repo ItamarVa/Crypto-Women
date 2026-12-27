@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:57:55.385Z",
+  "updated": "2026-12-27T17:43:46.159Z",
   "count": 46,
   "sources": [
     "The Defiant",
@@ -8,6 +8,74 @@
     "Bitcoin Embassy TLV"
   ],
   "items": [
+    {
+      "id": "1s05s0z",
+      "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-27T16:14:33.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/84277c9ac6ff307e757672449c93e57611ec5758-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "45ppg4",
+      "title": "Jupiter DAO Extends Staking Rewards at Half the Rate",
+      "link": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-27T15:26:04.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/396d2fb8ee9f435fb3de70e96f4c798e43248e6f-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "hv77q1",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+      "source": "Decrypt",
+      "lang": "en",
+      "date": "2026-12-27T15:01:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "mr9ukv",
+      "title": "Russian Senate Backs VAT Break for Eligible USDT Sales",
+      "link": "https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales",
+      "summary": "",
+      "source": "The Defiant",
+      "lang": "en",
+      "date": "2026-12-27T12:51:00.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/3e4941eafbc7d0ef4989768df8c39763d3433c7a-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
     {
       "id": "18cw355",
       "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
@@ -153,57 +221,6 @@
       "lang": "en",
       "date": "2026-12-27T06:06:29.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/1e69d3243d63cda48385fe6f28dad6f7b8c97dc1-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "1koeokb",
-      "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-27T05:57:02.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/b33926da51945aa6d209a5c8de8c49629072af0a-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "1hd7gjt",
-      "title": "Bitcoin Heads for Its First Back-to-Back Losing Years",
-      "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-27T05:56:04.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e7450bbcd98145b6979b828e37bf040ebcaff998-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
-      "id": "3r84er",
-      "title": "Sky Proposes Returning 50.3 Million USDS to Its Reserve",
-      "link": "https://thedefiant.io/news/defi/sky-proposes-returning-50-3-million-usds-to-its-reserve",
-      "summary": "",
-      "source": "The Defiant",
-      "lang": "en",
-      "date": "2026-12-27T05:55:46.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7f409e33621ae70218a5c4ba658ad71887b7e6d9-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -359,13 +376,27 @@
       "lang": "en",
       "date": "2026-12-24T18:01:03.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-18-gID_7.png",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
+      "title_he": "בינה מלאכותית בשנת 2026: איך בוחרים את המודל הנכון לצרכים שלכם?",
+      "brief_he": "סקירה של מודלי שפה מובילים בשנת 2026 והבחנה בין כלי פיתוח לבין כלי כתיבה יצירתית.",
+      "commentary_he": "שנת 2026 מסמנת נקודת מפנה משמעותית באופן שבו אנחנו משתמשים בבינה מלאכותית. אם בעבר הממשק המוכר ביותר היה צ'אט בוט פשוט שעונה על שאלות, כיום המודלים השתכללו לכדי סוכנים אוטונומיים המסוגלים לנהל פרויקטים שלמים, להפעיל תוכנות ולבצע משימות מורכבות שדרשו בעבר שעות עבודה אנושיות. עבור מי שעוקב אחר התחום, השאלה היא כבר לא 'מה המודל הכי חזק', אלא 'מה המודל הכי מתאים למשימה הספציפית שלי'. בדומה לבחירת רכב, אין טעם לבחור במכונית מרוץ אם המטרה היא הובלת ציוד כבד, וחשוב להבין את היתרונות והמגבלות של כל כלי לפני שמשלבים אותו בעבודה היומיומית.\n\nעל פי פרסום של Decrypt, הבחירה במודל הנכון עוברת דרך הבנה של עלויות וביצועים. מודל Claude Fable 5.2 של חברת Anthropic, ששוחרר בנובמבר, נחשב למוביל בתחום ה-'vibe coding' – היכולת להפוך רעיונות למוצרים תוכנתיים מתפקדים ללא צורך בכתיבת קוד ידנית. עלות השימוש ב-API של מודל זה עומדת על 8 דולר למיליון טוקנים של קלט ו-40 דולר למיליון טוקנים של פלט. מנגד, למשימות של כתיבה יצירתית, המודל המועדף הוא Claude Opus 5.5, המציע איזון טוב יותר בין עלות לתועלת, עם מחיר של 4 דולר לקלט ו-20 דולר לפלט. מודל זה תומך בחלון הקשר של מיליון טוקנים, מה שמאפשר למשתמשים להזין טקסטים ארוכים ומורכבים כגון כתבי יד או תסריטים מבלי לאבד את הרצף העלילתי.\n\nההבחנה בין סוגי המודלים נובעת מהצרכים השונים של המשתמשים. בפיתוח תוכנה, היכולת של המודל להבין את הארכיטקטורה הכוללת של הפרויקט היא קריטית, והשימוש ב-Claude Fable יחד עם כלי פיתוח נלווים מאפשר למודל לבצע שינויים במספר קבצים במקביל ולזהות תקלות בזמן אמת. לעומת זאת, בכתיבה יצירתית, אינטליגנציה גבוהה מדי עלולה לעיתים להוביל לתוצאות מלאכותיות או עמוסות מדי במטאפורות. כאן, היכולת של המודל לשמור על עקביות נרטיבית וסגנון כתיבה אנושי היא בעלת ערך רב יותר מאשר יכולות חישוב מורכבות. השימוש במודלים אלו דורש הבנה עמוקה של התהליך היצירתי, שכן מדובר בתהליך איטרטיבי של ניסוי, טעות וליטוש.\n\nחשוב להתייחס גם להיבטי הסיכון והעלויות. ככל שהפרויקטים הופכים לשאפתניים יותר, כך גם העלויות עולות, במיוחד כאשר סוכני בינה מלאכותית נדרשים לקרוא קבצים גדולים שוב ושוב או להריץ בדיקות חוזרות. המערכות הללו, למרות התקדמותן, אינן חסינות מטעויות, והסתמכות מוחלטת עליהן ללא בקרה אנושית עלולה להוביל לתוצאות לא רצויות. מלחמת המדדים (benchmarks) בין החברות השונות לעיתים מטעה, שכן שיפורים טכניים קטנים במבחנים מבודדים לא תמיד מתרגמים לשיפור בחוויית המשתמש בעולם האמיתי. לכן, הגישה המומלצת היא לבחון את המודלים על בסיס צרכים מעשיים ולא על סמך נתוני מעבדה בלבד.\n\nלסיכום, שנת 2026 מציבה בפנינו ארגז כלים עשיר מאי פעם. המפתח להצלחה הוא לא רק בבחירת הטכנולוגיה החזקה ביותר, אלא בבחירת הכלי הנכון לכל משימה. עבור מי שבונה אפליקציות, היכולת לתאר את הרעיון במילים פשוטות ולקבל תוצר מוגמר היא קפיצת מדרגה, בעוד שעבור כותבים, היכולת לנהל נפחי מידע עצומים מבלי לאבד את הניואנסים היא השינוי המשמעותי. השוק ממשיך להתפתח במהירות, וסביר להניח שפערים במחירים ובביצועים ימשיכו להצטמצם, מה שינגיש את הטכנולוגיה הזו למשתמשים נוספים בעתיד הקרוב.",
+      "terms_he": [
+        {
+          "term": "Vibe coding",
+          "explain": "פיתוח תוכנה באמצעות שפה טבעית, שבה המשתמש מתאר את הרעיון והמודל כותב את הקוד הנדרש."
+        },
+        {
+          "term": "Context window",
+          "explain": "כמות המידע שהמודל יכול 'לזכור' ולהתייחס אליו בבת אחת בזמן יצירת התוכן."
+        }
+      ],
+      "points_he": [
+        "יש להתאים את המודל למשימה: מודלי פיתוח דורשים יכולות הסקה גבוהות, בעוד מודלי כתיבה דורשים עקביות וסגנון.",
+        "ניהול עלויות ב-API: שימוש במודלים יקרים למשימות פשוטות עלול להוביל להוצאות גבוהות ללא צורך.",
+        "החשיבות של חלון הקשר: עבור כתיבה ארוכה, חלון הקשר גדול הוא קריטי לשמירה על רצף עלילתי.",
+        "בקרה אנושית: גם מודלים מתקדמים ב-2026 דורשים פיקוח כדי להבטיח את איכות התוצאה הסופית."
+      ],
+      "meaning_he": "הבנת ההבדלים בין מודלי בינה מלאכותית מאפשרת למשתמשים לייעל את עבודתם ולחסוך בעלויות, תוך ניצול מקסימלי של הטכנולוגיה החדשה.",
+      "gen_v": 6
     },
     {
       "id": "1cj7kql",
@@ -616,23 +647,6 @@
       ],
       "meaning_he": "המעבר של נכסים פיננסיים לבלוקצ'יין מנגיש הזדמנויות גלובליות חדשות, אך מחייב אימוץ של תפיסת עולם פיננסית שונה ממה שהכרנו בבנק או בבורסה.",
       "gen_v": 6
-    },
-    {
-      "id": "1k30e75",
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "source": "Decrypt",
-      "lang": "en",
-      "date": "2026-12-23T13:16:26.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
     },
     {
       "id": "1hhw895",
