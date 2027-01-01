@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:04:22.555Z",
+  "updated": "2027-01-01T21:57:02.200Z",
   "count": 46,
   "sources": [
     "The Defiant",
@@ -9,14 +9,14 @@
   ],
   "items": [
     {
-      "id": "131zc1f",
-      "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
-      "link": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
+      "id": "og8cp1",
+      "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T10:47:08.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/3ec263b160becba5cfba8aa174c8726e3fbd1773-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T21:31:24.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/143d1e0cf9571d8a90af1f5167c0a60f7beded94-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -26,14 +26,14 @@
       "gen_v": null
     },
     {
-      "id": "x0ha85",
-      "title": "California’s Ban on AI Companion Toys Takes Effect",
-      "link": "https://thedefiant.io/frontier/regulation/california-s-ban-on-ai-companion-toys-takes-effect",
+      "id": "67ae46",
+      "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+      "link": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T10:46:50.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/3cf946baa2d47ecc7e6e5bb5798081cf57fcdde9-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T21:21:33.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/c1b58ce8f7708ac2212a068c5b251dc84e998fc2-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -43,14 +43,14 @@
       "gen_v": null
     },
     {
-      "id": "pvd2sj",
-      "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+      "id": "19sjrvy",
+      "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+      "link": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T09:42:21.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/c8e4c719b65e992b5ca55dce0fef7c553f8a41f2-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T20:51:10.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/88f2b3c792b011f9dedf143d9260a8ac25870cd8-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -60,14 +60,14 @@
       "gen_v": null
     },
     {
-      "id": "17caade",
-      "title": "Chip Surge Lifts South Korean Exports to $141.3 Billion",
-      "link": "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion",
+      "id": "1buh1s6",
+      "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T09:41:11.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/b0854a00a5b0178dd650340883c897dc342f43f4-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T20:21:24.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/010047e4f26a620c797071eb6939bd41b388d6ab-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -77,14 +77,14 @@
       "gen_v": null
     },
     {
-      "id": "iqlcts",
-      "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
-      "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+      "id": "mol7jv",
+      "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+      "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T08:59:11.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ff5003da5fe342327aab71fcdada93fdb2634484-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T19:26:14.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/5c5f47c6cc045f63ce88bff5fc7b5bcec195b015-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -94,14 +94,14 @@
       "gen_v": null
     },
     {
-      "id": "1lvc18q",
-      "title": "China’s Draft AI Law Would Let Beijing Counter Foreign Curbs",
-      "link": "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
+      "id": "16kjz7z",
+      "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+      "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T08:09:59.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9939e7bc241b193fb3bcbaebc3093ae00a5bbf46-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T19:14:56.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/061b1056cfe30c43ace2a48d7479e3bfdfbb6ebb-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -111,14 +111,44 @@
       "gen_v": null
     },
     {
-      "id": "18xcaj2",
-      "title": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens",
-      "link": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
+      "id": "c2nwro",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "source": "Decrypt",
+      "lang": "en",
+      "date": "2027-01-01T18:01:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg",
+      "title_he": "התעוררות הלווייתנים: מה מלמדת אותנו תנועת המטבעות העתיקים בביטקוין?",
+      "brief_he": "שנת 2026 מסמנת מגמה יוצאת דופן של העברת ביטקוין מארנקים שהיו רדומים מאז ימי סאטושי, מה שמעלה שאלות חדשות על בעלות וניהול נכסים דיגיטליים.",
+      "commentary_he": "במשך שנים רבות, נהגו משקיעים ואנליסטים בשוק הקריפטו להתייחס למטבעות שנכרו בשנותיה הראשונות של רשת הביטקוין כאל שכבה גיאולוגית קבועה. מדובר במיליוני מטבעות שנכרו או נרכשו בראשית הדרך, נשמרו בארנקים קרים ונעלמו מהעין, כאשר רבים הניחו כי חלק ניכר מהם אבד לנצח. אולם, במהלך שנת 2026, השכבה הזו החלה לזוז. נתונים מחברת Galaxy Research מצביעים על כך שורה של ארנקים, שהיו רדומים במשך תקופות שבין 10 ל-17 שנים, חזרו לפעילות. למרות שזהותם של המחזיקים נותרה חסויה, עקבות הבלוקצ'יין מאפשרים לנו להבין את היקף התופעה ואת השפעתה הפוטנציאלית על השוק.\n\nעל פי הדיווחים, התנועה החלה כבר בתחילת השנה, כאשר ב-10 בינואר העביר כורה מתקופת סאטושי כ-2,000 מטבעות ביטקוין, ששווים הוערך בכ-182 מיליון דולר, רובם הופקדו בבורסת Coinbase. לאורך השנה, הקצב גבר. בין ה-16 ל-26 באוגוסט, שישה ארנקים שונים שהיו רדומים מאז 2011-2014 העבירו 553.59 מטבעות, בשווי של כ-40 מיליון דולר. בספטמבר נרשמה תנועה משמעותית נוספת של 1,971 מטבעות, בשווי של כ-161 מיליון דולר. המקרה הקיצוני ביותר התרחש ב-3 בדצמבר, כאשר נרשמה העברה של 800 מטבעות, בשווי של כ-47 מיליון דולר, שמקורם בפרסים שנכרו עוד ב-2009 ובתחילת 2010 – העברה של נכסים שהיו רדומים במשך כ-17 שנים, שיא חדש בתחום.\n\nהקשר משפטי סבוך מלווה חלק מהארנקים הללו. תביעה משפטית בניו יורק, שהוגשה על ידי תובע פסאודונימי בשם \"Noah Doe\" ושתי חברות מוויומינג, מנסה להגדיר כ-39,000 כתובות ביטקוין כרכוש נטוש. התביעה מתמקדת בכתובות המחזיקות בסך כולל של כ-3.8 מיליון ביטקוין, כולל כ-1.1 מיליון המיוחסים לסאטושי נאקאמוטו. עם זאת, התובעים אינם מחזיקים במפתחות הפרטיים, ולכן אין להם יכולת להזיז את המטבעות. מעניין לראות כיצד התביעה מתכווצת; עורך הדין של התובעים הגיש הודעות על הסרת כ-633 כתובות מהתביעה בין יולי לדצמבר, ככל הנראה לאחר שבעלי הארנקים הוכיחו שליטה עליהם על ידי הזזת המטבעות בפועל, מה שמוכיח כי \"רדום\" אינו בהכרח \"אבוד\".\n\nהשלכות התופעה רחבות ומעוררות דיון בקרב הקהילה הכלכלית. מצד אחד, חזרה של מטבעות עתיקים לשוק עשויה להיתפס כסימן למכירה פוטנציאלית, שכן לעיתים קרובות תנועות כאלו מתרחשות בנקודות מפנה בשוק. עם זאת, נתונים מראים כי חלק גדול מהמטבעות מועברים לכתובות חדשות ללא תיוג, ולא בהכרח לבורסות, מה שמרמז על אסטרטגיות ניהול הון מורכבות יותר ולא רק על מימוש מיידי. הסיכונים כאן נוגעים בעיקר להשפעה הפסיכולוגית על השוק והחשש מהצפת היצע, אך חשוב להדגיש כי מדובר בפרשנות של פעילות על שרשרת בלוקצ'יין בלבד. המקרה הבולט ביותר, של כורה שהעביר 15,400 מטבעות בשווי של כ-714 מיליון דולר בדצמבר, מדגיש את העושר העצום שעדיין טמון בארנקים מוקדמים אלו.\n\nלסיכום, העובדה שארנקים אלו מתעוררים לחיים מזכירה לנו שוב את הטבע הדינמי והלא-סופי של נכסים על הבלוקצ'יין. עבור המשקיע הממוצע, חשוב להבין שחוסר פעילות לאורך שנים אינו מעיד על היעלמות הנכס. בעוד שהתנועות הללו מייצרות כותרות, הן מהוות בעיקר תזכורת לכך שהביטקוין הוא נכס ששייך לבעלי המפתחות הפרטיים, ללא תלות בזמן או במוסדות משפטיים חיצוניים. המעקב אחר הכתובות הללו ממשיך לספק הצצה נדירה להיסטוריה של הרשת ולניהול הון של מחזיקים מוקדמים, וזהו כלי נוסף להבנת התנהגות השוק הכוללת.",
+      "terms_he": [
+        {
+          "term": "ארנק רדום",
+          "explain": "ארנק קריפטו שלא ביצע בו שום פעילות העברה (משיכה או הפקדה) במשך שנים רבות."
+        },
+        {
+          "term": "מפתח פרטי",
+          "explain": "קוד ייחודי שמאפשר לבעלי הארנק לחתום על עסקאות ולהוכיח בעלות על המטבעות בתוכו."
+        }
+      ],
+      "points_he": [
+        "תנועת מטבעות עתיקים אינה מעידה בהכרח על מכירה, אלא לעיתים על ניהול מחדש של נכסים.",
+        "התביעות המשפטיות נגד ארנקים רדומים נתקלות בקשיים, שכן עצם הזזת המטבעות מוכיחה בעלות.",
+        "היסטוריית הבלוקצ'יין חשופה לכולם, מה שמאפשר מעקב אחרי 'לווייתנים' ופעילות היסטורית בזמן אמת."
+      ],
+      "meaning_he": "התעוררות הלווייתנים המוקדמים מעידה על כך שהשוק הופך לשקוף יותר, אך גם מזכירה למשקיעים שהון דיגיטלי נותר בשליטת בעליו לאורך עשורים.",
+      "gen_v": 6
+    },
+    {
+      "id": "1p2dyz3",
+      "title": "Binance Warns of Safari Attacks on Unpatched iPhones",
+      "link": "https://thedefiant.io/news/security/binance-warns-of-safari-attacks-on-unpatched-iphones",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T07:27:09.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/8a80f08179b77f6bdf6141cfa28452f557daf9a9-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T17:40:18.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/6f2ce2773572e02f0ffba124c8dcf09a8ccbef06-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -128,14 +158,14 @@
       "gen_v": null
     },
     {
-      "id": "7i2icg",
-      "title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt",
-      "link": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+      "id": "funga3",
+      "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
+      "link": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T07:11:04.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/56ec4dab06ecc07814d02ebc22b88ad188c603db-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T16:57:51.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9ef93cbfee9553cb53813c75dd6a1561776fb6eb-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -145,14 +175,14 @@
       "gen_v": null
     },
     {
-      "id": "1369dka",
-      "title": "Australia’s Bitcoin Tax Change: When Valuations Matter",
-      "link": "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
+      "id": "1w04kvu",
+      "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
+      "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T07:07:13.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7f377f0272e14f6f30585c179182b28da77b0db9-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T16:32:55.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/db6da64ca77b04b7c34b989ed2edde7480b28969-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -162,14 +192,14 @@
       "gen_v": null
     },
     {
-      "id": "1cz04i3",
-      "title": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
-      "link": "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
+      "id": "uiqi5q",
+      "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+      "link": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T07:04:36.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/88be00a14dd4b46c9ffbc9686690551fd0cb7ec4-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T16:12:30.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/44f45ffe92277246da9003cd3d133652ea807460-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -179,14 +209,14 @@
       "gen_v": null
     },
     {
-      "id": "2ax6y1",
-      "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
-      "link": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
+      "id": "1v6fj0g",
+      "title": "Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T06:57:28.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/79cdb4e57aded8a4c5185b7369cc7f3ab85670a4-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T16:03:46.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/853e551c79a970ab1c7211aa303e95694ab007c1-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -196,14 +226,48 @@
       "gen_v": null
     },
     {
-      "id": "1ezzrfv",
-      "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
-      "link": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
+      "id": "1lr10da",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+      "source": "Decrypt",
+      "lang": "en",
+      "date": "2027-01-01T16:01:04.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "1uvanvb",
+      "title": "OpenAI Details an Agent’s Unreported Training Data Cut",
+      "link": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
       "summary": "",
       "source": "The Defiant",
       "lang": "en",
-      "date": "2027-01-01T06:49:57.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/8b9d6bbaadf6d59ed98f139d047b4837954d24aa-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "date": "2027-01-01T15:08:29.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/1e6053705f76e2ea91c34f9621c8f9b58aaf1d04-2048x1152.webp?w=800&amp;fit=max&amp;fm=jpg&amp;frame=1&amp;q=70&amp;bg=ffffff",
+      "title_he": null,
+      "brief_he": null,
+      "commentary_he": null,
+      "terms_he": [],
+      "points_he": [],
+      "meaning_he": null,
+      "gen_v": null
+    },
+    {
+      "id": "khf5v1",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "source": "Decrypt",
+      "lang": "en",
+      "date": "2027-01-01T14:01:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/crystal-ball-decrypt-style-gID_7.jpg",
       "title_he": null,
       "brief_he": null,
       "commentary_he": null,
@@ -544,85 +608,6 @@
       "gen_v": 6
     },
     {
-      "id": "fupvx2",
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-      "source": "Decrypt",
-      "lang": "en",
-      "date": "2026-12-29T21:36:03.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-      "title_he": "פרצת האבטחה ב-Coinbase: ניתוח המקרה שחשף פגיעות במערכות הפיקדונות",
-      "brief_he": "חברת הניתוח BitOK מעריכה כי האקר ניצל באג טכני ב-Coinbase כדי למשוך כ-87 מיליון דולר לאחר חודשים של הכנה מוקדמת.",
-      "commentary_he": "אירועי אבטחה בבורסות קריפטו גדולות מעוררים תמיד שאלות עקרוניות לגבי חוסנן של המערכות שאנו מפקידים בהן את נכסינו. בסוף שנת 2026, עלתה לכותרות פרצה משמעותית בבורסת Coinbase, שעל פי הערכות של חברת הניתוח הבלוקצ'ייני BitOK, הובילה לאובדן של כ-87.56 מיליון דולר. המקרה אינו רק סיפור על גניבת כספים, אלא תזכורת לכך שגם מוסדות פיננסיים גדולים ומבוססים עשויים להיות חשופים לטעויות תפעוליות מורכבות, וכי האיום אינו מגיע תמיד מפריצה ישירה למערכות הליבה, אלא לעיתים מניצול של תהליכים עסקיים שגויים. עבור משקיעים, ההבנה של אופן התרחשות אירועים כאלו היא חיונית לניהול סיכונים מושכל בעולם הנכסים הדיגיטליים.\n\nעל פי הדיווח של BitOK, התוקף החל בהכנות ארוכות טווח כבר במאי 2025, כשהוא מבצע מאות פעולות בדיקה בבורסות שונות לפני שהחל לפעול מול Coinbase. הדו\"ח מציין כי החל מיולי 2026 זוהו העברות שקשורות לאותו גורם, כאשר בחודש דצמבר לבדו בוצעו 85 משיכות מתוך 57 חשבונות שונים שקושרים לחשוד. השיטה ששימשה את התוקף הייתה מתוחכמת: הוא ניצל באג שקשור לאופן שבו Coinbase אישרה פיקדונות על גבי רשת סולנה. התוקף פתח חשבונות אסימונים ריקים, קישר אותם לבורסה, סגר ופתח אותם שוב תחת בעלים שונים, ובכך גרם למערכת של הבורסה \"להאמין\" כי הופקדו כספים, בעוד שהפעולות היו ריקות מתוכן. כתוצאה מכך, הבורסה זיכתה את חשבונות התוקף בכספים שלא היו קיימים, ורוב הסכום נמשך תוך דקות ספורות.\n\nהרקע הטכני לאירוע מדגיש את המורכבות של אינטראקציה בין רשתות בלוקצ'יינים שונות לבין הממשקים הפיננסיים של הבורסות. Coinbase טענה כי לא הייתה חדירה למערכות הפנימיות שלה או גניבה של מפתחות פרטיים, אלא מדובר בבאג בודד בעיבוד הפיקדונות שתוקן מיד עם גילויו. עם זאת, העובדה שמדובר בתהליך שנמשך חודשים ארוכים מעלה שאלות לגבי מערכות ניטור הסיכונים של הבורסה. עבור משקיעים, האירוע מדגיש את החשיבות של הבנת המנגנונים שמאחורי הקלעים; כאשר בורסה מסתמכת על נתוני בעלות מיושנים או לא מדויקים בשרשרת, נוצר חלון הזדמנויות עבור גורמים עוינים לנצל פערים אלו לטובתם האישית, מבלי להזדקק ליכולות פריצה קלאסיות.\n\nההשלכות של הפרצה חורגות מעבר לסכום הכספי שנגנב, שכן הן משפיעות על האמון הציבורי במוסדות פיננסיים בתחום הקריפטו. הבורסה הצהירה כי כספי הלקוחות לא נפגעו, שכן הסכום שנגנב הגיע מהמזומנים התאגידיים שלה, אך מדובר בסיכון תפעולי מתמשך. יתרה מכך, הניסיונות של גורמים עוינים להשיג מידע או גישה לחשבונות דרך שוחד או תקיפות הנדסה חברתית, כפי שקרה במקרים קודמים ב-2025, מראים כי האיומים הם רב-ממדיים. העובדה ש-Coinbase שיתפה את שיטות התקיפה עם קבוצות אבטחה בתעשייה מעידה על כך שמדובר בבעיה מערכתית שדורשת שיתוף פעולה רחב יותר כדי למנוע הישנות מקרים דומים בעתיד.\n\nלסיכום, המקרה הזה מזכיר לנו כי בעולם הפיננסים המבוזר, האבטחה היא לא רק עניין של הצפנה חזקה, אלא גם של דיוק בתהליכים תפעוליים וניהול סיכונים קפדני. עבורנו כמשקיעים, הלקח הוא כפול: ראשית, חשיבות הגיוון בנכסים ובפלטפורמות, ושנית, ההבנה כי גם בורסות מובילות הן בסופו של דבר מערכות תוכנה המורכבות מקוד אנושי, שעלול להכיל פגמים. מומלץ תמיד להישאר מעודכנים בפרסומים רשמיים של הבורסות בהן אתם פועלים ולשמור על מודעות גבוהה לאופן שבו מתבצעות העברות הנכסים שלכם, שכן ערנות היא קו ההגנה הראשון בכל השקעה.",
-      "terms_he": [
-        {
-          "term": "באג בעיבוד פיקדונות",
-          "explain": "כשל תוכנתי שגורם למערכת פיננסית לאשר קבלת כספים או נכסים למרות שלא בוצעה העברה בפועל."
-        },
-        {
-          "term": "סיכון תפעולי",
-          "explain": "הסיכון להפסד הנובע מכשלים בתהליכים פנימיים, מערכות או גורמים אנושיים בתוך ארגון."
-        }
-      ],
-      "points_he": [
-        "התקיפה לא הייתה פריצה למערכות הליבה אלא ניצול של באג בתהליך אימות פיקדונות.",
-        "ההכנות לתקיפה ארכו חודשים, מה שמצביע על דפוס פעולה מתוכנן וסבלני של גורמים עוינים.",
-        "ניהול סיכונים אישי כולל הבנה של הפלטפורמות בהן אנו מחזיקים נכסים וכיצד הן מנהלות את תהליכי ההפקדה והמשיכה שלהן.",
-        "שקיפות מצד הבורסות לגבי פרצות אבטחה היא קריטית לשמירה על אמון השוק."
-      ],
-      "meaning_he": "המקרה מדגיש את הפגיעות של בורסות מרכזיות לטעויות תפעוליות מורכבות, ומזכיר למשקיעים שהגנה על נכסים דורשת עירנות גם לגבי המערכות הטכנולוגיות שמאחורי הפלטפורמות.",
-      "gen_v": 6
-    },
-    {
-      "id": "1isv771",
-      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-      "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
-      "source": "Decrypt",
-      "lang": "en",
-      "date": "2026-12-29T20:34:57.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
-      "title_he": "פריצת הענק ב-Google: מה קרה למודלי ה-AI המתקדמים?",
-      "brief_he": "ה-FBI חוקר פריצה לשרתי Google שבה נגנב קוד מקור של מודלי הבינה המלאכותית Gemini, מה שמעלה שאלות על אבטחת טכנולוגיות AI רגישות.",
-      "commentary_he": "בעולם הטכנולוגיה, הפיתוחים האחרונים בתחום הבינה המלאכותית נחשבים לקניין הרוחני היקר והשמור ביותר. לכן, הדיווח על פריצה לשרתי Google במהלך חג המולד, שבמסגרתה נגנב קוד מקור של מודלי ה-Gemini המתקדמים ביותר של החברה, מהווה אירוע בעל משמעות אסטרטגית. על פי הפרסומים, האקרים הצליחו לחדור לסביבת ענן ששימשה לבדיקות של מודלי Gemini 4 Carbon ו-Hydrogen, תוך ניצול פרצה שקשורה לאישורי עובד. האירוע הזה מציב את נושא אבטחת הבינה המלאכותית בראש סדר העדיפויות, לא רק עבור ענקיות הטכנולוגיה, אלא עבור כל מי שמשתמש בטכנולוגיה הזו בחייו המקצועיים והאישיים.\n\nהעובדות שנחשפו מצביעות על כך שהפריצה התרחשה ב-24 וב-25 בדצמבר, כאשר התוקפים הצליחו להעתיק קוד מקור רגיש לפני שצוותי האבטחה של Google חסמו את הגישה. השאלה המרכזית שנותרה ללא מענה רשמי היא האם נגנבו גם ה'משקולות' (Weights) של המודלים – אותם ערכים מספריים שמתקבלים בתהליך הלמידה ומאפשרים למודל 'להבין' ולפעול. ללא המשקולות הללו, קשה מאוד לשחזר את המודל במלוא עוצמתו, אך אם הן אכן נגנבו, המשמעות היא שגורמים חיצוניים עלולים להקים גרסאות עצמאיות של Gemini, ללא המגבלות והחסמים האתיים ש-Google הטמיעה בהם. מומחי אבטחה מעריכים כי מדינות בעלות יכולות טכנולוגיות גבוהות עשויות להיות היעד הסופי של מידע כזה.\n\nהרקע לאירוע מציב את Google בעמדה מאתגרת. מודל ה-Carbon, שהוצג באוקטובר, כולל יכולות מתקדמות בתחומי אבטחת סייבר וחשיבה מדעית, מה שהוביל את החברה להגביל את הגישה הציבורית אליו מטעמי בטיחות. הפריצה מדגישה את הפער בין היכולת לפתח טכנולוגיות פורצות דרך לבין היכולת להגן עליהן מפני ניסיונות ריגול תעשייתי. בעוד ש-Alphabet דיווחה על האירוע לרשות ניירות ערך האמריקאית (SEC) כאירוע אבטחה משמעותי, היא הדגישה כי לא נמצאו ראיות לכך שהתוקפים השפיעו על פעילות המוצרים או גישה למידע של לקוחות. עם זאת, עצם הגניבה של קוד המקור הוא מכה תדמיתית וטכנולוגית משמעותית.\n\nהתמונה הרחבה יותר נוגעת למירוץ החימוש בתחום ה-AI. גניבת טכנולוגיה חוסכת למתחרים או למדינות שנים של פיתוח והשקעות של מיליארדי דולרים. כפי שציינה סינתיה קייזר, מומחית לאבטחת סייבר, השאלה היא מדוע להשקיע בפיתוח עצמאי אם ניתן להשיג את התוצאה הסופית דרך פריצה. Google כבר זיהתה בעבר ניסיונות של גורמים שונים לנסות ולשחזר את יכולות ה-Gemini באמצעות טכניקות כמו 'זיקוק' (Distillation), שבה מאמנים מודל אחד על בסיס תשובות של מודל חזק יותר. הפריצה הנוכחית היא הסלמה משמעותית בטקטיקות אלו, והיא מחייבת את כלל התעשייה לבחון מחדש את אבטחת סביבות הפיתוח של מודלי בינה מלאכותית.\n\nלסיכום, האירוע הזה מהווה תזכורת לכך שבינה מלאכותית היא לא רק כלי עבודה, אלא נכס אסטרטגי המושך תשומת לב של גורמים עוינים. עבורנו כחברי קהילה שמתעניינים בטכנולוגיה ובחדשנות, חשוב להבין שהאבטחה של התחום הזה נמצאת עדיין בשלבי התבגרות. בעוד ש-Google פועלת עם גורמי אכיפת החוק, הלקח העיקרי הוא שהגנה על קניין רוחני בעידן ה-AI דורשת סטנדרטים חדשים של אבטחת ענן וניהול גישות. ככל שהטכנולוגיה תהיה משמעותית יותר בחיינו, כך נצטרך להיות מודעים יותר לסיכונים הכרוכים בשימוש בה, ולוודא שהחברות שאנו סומכים עליהן נוקטות בכל האמצעים להגנה על המידע והפיתוחים שלהן.",
-      "terms_he": [
-        {
-          "term": "משקולות (Weights)",
-          "explain": "הערכים המספריים בתוך מודל AI שנקבעו במהלך האימון וקובעים את אופן פעולתו והחלטותיו."
-        },
-        {
-          "term": "קוד מקור",
-          "explain": "הוראות התכנות המהוות את הבסיס הטכני של תוכנה או מודל בינה מלאכותית."
-        }
-      ],
-      "points_he": [
-        "גניבת קוד מקור של מודלי AI מעלה חששות לגבי שכפול טכנולוגיות רגישות ללא מגבלות בטיחות.",
-        "הפריצה התבצעה דרך ניצול אישורי עובד, מה שמדגיש את החשיבות של אבטחת גישה פנים-ארגונית.",
-        "חשיבות ההבחנה בין קוד מקור לבין 'משקולות' (Weights) של מודל לצורך הבנת הנזק הפוטנציאלי.",
-        "האירוע מדגיש את הצורך בהגברת אבטחה סביב פיתוחים טכנולוגיים בעלי חשיבות אסטרטגית."
-      ],
-      "meaning_he": "הפריצה ל-Google ממחישה את הערך האסטרטגי העצום של טכנולוגיות בינה מלאכותית ואת הסיכונים הכרוכים בהן כנכסים דיגיטליים רגישים.",
-      "gen_v": 6
-    },
-    {
-      "id": "e7kwff",
-      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-      "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
-      "source": "Decrypt",
-      "lang": "en",
-      "date": "2026-12-29T20:08:10.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
-    },
-    {
       "id": "d5y76q",
       "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
       "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
@@ -648,13 +633,31 @@
       "lang": "en",
       "date": "2026-12-29T19:43:55.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Judge-Halts-Single-Stock-Perpetuals-at-Coinbase-COIN-Kalshi-and-Bitnomial-Citing-Investor-Risks.jpg",
-      "title_he": null,
-      "brief_he": null,
-      "commentary_he": null,
-      "terms_he": [],
-      "points_he": [],
-      "meaning_he": null,
-      "gen_v": null
+      "title_he": "התערבות משפטית בשוק הנגזרים: בית המשפט עצר את המסחר בחוזים תמידיים על מניות בבורסות הקריפטו",
+      "brief_he": "בית משפט פדרלי בארה\"ב הורה על עצירת האישורים לחוזים עתידיים על מניות בבורסות קריפטו, בשל חששות כבדים בנוגע לסיכוני מינוף והיעדר פיקוח רגולטורי מספק.",
+      "commentary_he": "בשבועות האחרונים נרשמה התפתחות משמעותית בזירת הרגולציה הפיננסית בארצות הברית, עם פסיקה של בית המשפט המחוזי בניו יורק ששינתה את כללי המשחק עבור שלוש בורסות קריפטו מרכזיות: Coinbase, Kalshi ו-Bitnomial. השופטת לורנה ג'. שופילד הורתה על הקפאת אישוריה של הוועדה למסחר בחוזים עתידיים על סחורות (CFTC) המאפשרים למסחר ב'חוזים תמידיים' (Perpetuals) על מניות בודדות. החלטה זו מגיעה בעקבות תביעה שהגיש איגוד שוקי ההון (Capital Markets Alliance Association), אשר טען כי הסיווג הרגולטורי של מוצרים אלו אינו תקין ועלול להוביל לנזק משמעותי למשקיעים קמעונאיים. הפסיקה, שניתנה בסוף דצמבר 2026, דורשת מה-CFTC להיערך לציות להנחיות עד ה-5 בינואר 2027, מה שמעמיד את המשך הפעילות של חוזים אלו בספק רב בטווח המיידי.\n\nהיקפי המסחר בחוזים אלו אינם מבוטלים כלל. על פי הדיווחים, השוק המדובר רשם נפחי מסחר יומיים העולים על מיליארד דולר, כאשר רק בבורסת Kalshi נרשם נפח מסחר נומינלי של כ-10.75 מיליארד דולר בחוזים אלו במהלך חודש נובמבר בלבד. החוזים התמידיים מאפשרים למשקיעים לבצע ספקולציות על עליית או ירידת מחיר של מניה מסוימת מבלי להחזיק בנכס הבסיס עצמו, וללא תאריך תפוגה מוגדר. ה-CFTC אישרה את המודל הזה ב-3 בנובמבר, אך השופטת שופילד קבעה כי הסיווג של מוצרים אלו כ'חוזים עתידיים' עשוי להיות שגוי, וכי ייתכן שמדובר ב'חוזים להחלפה מבוססי ניירות ערך' (Security-based swaps) – תחום שנמצא תחת סמכותה הבלעדית של רשות ניירות הערך (SEC) על פי חוק דוד-פרנק.\n\nהרקע למחלוקת טמון בהבדל המהותי בין חוזים עתידיים סטנדרטיים לבין החוזים התמידיים הללו. בעוד שבחוזים רגילים ישנה חובה למסירה של הנכס או תאריך פקיעה ברור, החוזים התמידיים פועלים באמצעות תשלומים תקופתיים שנועדו להצמיד את מחיר החוזה למחיר המניה. השופטת ציינה כי ה-CFTC לא סיפקה הסבר מניח את הדעת לשינוי בעמדתה ארוכת השנים, לפיה נגזרים ללא תאריך פקיעה נחשבים כחוזים להחלפה (Swaps). עמדה זו משנה את תמונת הפיקוח ומעניקה ל-SEC דריסת רגל משפטית משמעותית במאבק על השליטה הרגולטורית במוצרים פיננסיים חדשניים אלו, תוך הגנה על הפרדת הסמכויות שנקבעה לאחר המשבר הפיננסי של 2008.\n\nמעבר לסוגיה המשפטית, בית המשפט הביע חשש כבד מהיבטים של הגנת המשקיע, ובפרט מהשימוש במינוף גבוה. לפי הנתונים שהוצגו, בעוד שכללי הפדרל ריזרב מגבילים את רמת המינוף שניתן לקבל ברכישת מניות רגילה – כך ש-2,000 דולר מאפשרים חשיפה של לכל היותר 4,000 דולר – בחוזים המוצעים על ידי Kalshi, אותו סכום של 2,000 דולר יכול היה להוביל לחשיפה של בין 12,900 ל-13,300 דולר. רמות מינוף אלו חושפות את המשקיע הקמעונאי לסיכון של חיסול מיידי של הפוזיציה בתנודות מחיר מתונות. בנוסף, השופטת הצביעה על כך שחוזים אלו אינם נסחרים בתוך מערכת ה-Consolidated Audit Trail (CAT), המשמשת את הרגולטורים למעקב אחר מניפולציות וסחר במידע פנים, מה שיוצר 'שטח מת' פיקוחי המעלה חששות לאבטחת השוק.\n\nלסיכום, הפסיקה מהווה תזכורת חדה לכך שהחדשנות הטכנולוגית והפיננסית בעולם הקריפטו פוגשת את המערכות הרגולטוריות המסורתיות בנקודות חיכוך משמעותיות. המעבר מפעילות בנכסים דיגיטליים טהורים למסחר בנגזרים של מניות מסורתיות מחייב עמידה בסטנדרטים מחמירים של שקיפות וניהול סיכונים. עבור המשקיעים, המשמעות היא שהרגולטורים הופכים אקטיביים יותר בבחינת המוצרים החדשים, וייתכן שנראה הידוק נוסף של הדרישות בטרם יורשו בורסות אלו להציע כלים בעלי סיכון גבוה לציבור הרחב. הדיון המשפטי צפוי להימשך, אך המסר של בית המשפט ברור: החדשנות אינה פוטרת את הגופים הפיננסיים מחובת הוכחת יציבות והגנה על המשקיע הקטן.",
+      "terms_he": [
+        {
+          "term": "חוזים תמידיים (Perpetuals)",
+          "explain": "סוג של חוזה נגזר ללא תאריך פקיעה, המאפשר ספקולציה על מחיר נכס עם רמות מינוף גבוהות."
+        },
+        {
+          "term": "מינוף (Leverage)",
+          "explain": "שימוש בהון מושאל כדי להגדיל את החשיפה לנכס פיננסי, מה שמגדיל הן את הפוטנציאל לרווח והן את הסיכון להפסד."
+        },
+        {
+          "term": "חוזים להחלפה (Swaps)",
+          "explain": "הסכם פיננסי להחלפת תזרימי מזומנים בין שני צדדים, המשמש לניהול סיכונים או לספקולציה, ונתון לרגולציה הדוקה."
+        }
+      ],
+      "points_he": [
+        "החלטת בית המשפט עוצרת את המסחר בחוזים תמידיים על מניות בבורסות קריפטו בשל ספקות לגבי הסיווג הרגולטורי שלהם.",
+        "הביקורת המרכזית נוגעת למינוף הגבוה המותר למשקיעים, שעלול להוביל להפסדים מהירים במקרה של תנודות מחיר.",
+        "היעדר פיקוח באמצעות מערכות דיווח מסורתיות (כמו ה-CAT) מעלה חששות לגבי מניפולציות בשוק וסחר במידע פנים.",
+        "המאבק המשפטי מדגיש את המתח בין ה-CFTC ל-SEC על תחומי אחריות וסמכות רגולטורית במוצרים פיננסיים היברידיים."
+      ],
+      "meaning_he": "הפסיקה מסמנת שינוי כיוון רגולטורי שבו בתי המשפט בארה\"ב מתחילים להפעיל בלמים על מוצרי נגזרים בקריפטו שחורגים מהגדרות מסורתיות, במטרה להגן על משקיעים מפני מינוף עודף וסיכוני שוק.",
+      "gen_v": 6
     },
     {
       "id": "1m2txi4",
